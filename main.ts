@@ -12,13 +12,13 @@ import { dirname, join } from "node:path";
 const RECIPE = [
   "Sauvage-Inspired DIY \u2014 20 mL, 15% EDP",
   "",
-  "Concentrate (3.0 mL): ambroxan 0.30 g; vanilla absolute 0.30 mL (6 drops); lavender oil 0.50 mL (10 drops); star anise oil 0.20 mL (4 drops); Sichuan pepper oil 0.30 mL (6 drops); Calabrian bergamot oil 0.60 mL (12 drops).",
+  "Concentrate (3.0 mL): ambroxan 0.30 g; vanilla 0.30 mL; lavender 0.50 mL; star anise 0.20 mL; Sichuan pepper 0.30 mL; bergaptene-free bergamot 0.55 mL.",
   "",
-  "Method: 1) Dissolve ambroxan and vanilla in a 30 mL amber glass bottle. 2) Add lavender, star anise and Sichuan pepper; swirl. 3) Add bergamot last, cap and shake 30 seconds. 4) Macerate 14 days in a cool dark place, shaking daily. 5) Add 17 mL perfumer's alcohol (190 proof) for a 15% EDP; rest 48 hours, then chill 24 hours and filter through a coffee filter.",
+  "Method: 1) Dissolve ambroxan and vanilla in a 30 mL amber bottle. 2) Add lavender, star anise and Sichuan pepper; swirl. 3) Add bergamot last, cap and shake 30 seconds. 4) Macerate 14 days in a cool dark place, shaking daily. 5) Add 17 mL perfumer's alcohol (190 proof) for 15% EDP; rest 48 hours, chill 24 hours, filter through a coffee filter. 6) Mature 7 days before use: pepper softens, ambroxan settles into vanilla.",
   "",
-  "Wear: bright bergamot opens, peppered lavender warms the heart, ambroxan and vanilla ground the drydown.",
+  "Wear: bergamot opens bright, peppered lavender warms, ambroxan and vanilla ground the drydown.",
   "",
-  "Safety: patch-test one drop on the inner forearm and wait 24 hours. Alcohol is flammable \u2014 no flames, mix near an open window. Store cool, dark and upright, away from children. Do not ingest; keep off broken skin.",
+  "Safety: patch-test one drop on the forearm, wait 24 hours. Bergamot is phototoxic \u2014 avoid sun after use; this recipe uses bergaptene-free oil. Alcohol is flammable \u2014 no flames, mix near an open window. Store cool, dark, upright, away from children. Do not ingest; keep off broken skin.",
 ].join("\n");
 
 function main(): void {
